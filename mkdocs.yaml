@@ -1,0 +1,50 @@
+site_name: tree-sitter-glorp
+site_url: https://greysondn.github.io/tree-sitter-glorp/
+copyright: A tree-sitter grammar for Glorp.
+
+theme:
+    name: lab-lattice
+    tabs: true
+
+plugins:
+    - search
+    - selfhost
+    - woff2
+    - selfhost-check
+    - social-cards
+    - header-menu:
+        items:
+            - Overview: index.md
+            - How: how/index.md
+            - Why: why/index.md
+            - Colophon: colophon.md
+            - Extras:
+                - Source: https://github.com/greysondn/tree-sitter-glorp
+    - provenance
+    - slashpages:
+        pages:
+            - colophon
+
+extra:
+    version:
+        provider: mike
+
+nav:
+    - Overview: index.md
+    - How:
+        - how/index.md
+        - Build and publish these docs: how/docs.md
+    - Why:
+        - why/index.md
+        - Why a second parser: why/second-parser.md
+
+markdown_extensions:
+    - admonition
+    - attr_list
+    - tables
+    - pymdownx.details
+    - pymdownx.highlight:
+        anchor_linenums: true
+        pygments_lang_class: true
+    - pymdownx.inlinehilite
+    - pymdownx.superfences
