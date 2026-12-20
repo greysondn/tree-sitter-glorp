@@ -22,6 +22,13 @@ The documentation site (`docs/` and `mkdocs.yaml`) is the only documentation.
 `README.md` points at it. When you change the grammar, change its page in the
 same commit.
 
+## The grammar
+
+`src/parser.c` and the other files `tree-sitter generate` writes are committed:
+regenerate after changing `grammar.js`, and do not edit them by hand. Before
+committing, run `npx tree-sitter test` and `tools/compare_with_glorp.py` (see
+the "Change the grammar" page).
+
 ## Glorp's rules
 
 No game data: tests and examples use made-up code. See "The legal line" in

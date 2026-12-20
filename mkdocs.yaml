@@ -16,6 +16,7 @@ plugins:
         items:
             - Overview: index.md
             - How: how/index.md
+            - Reference: reference/index.md
             - Why: why/index.md
             - Colophon: colophon.md
             - Extras:
@@ -33,7 +34,10 @@ nav:
     - Overview: index.md
     - How:
         - how/index.md
+        - Parse Glorp from Python: how/python.md
+        - Change the grammar: how/change.md
         - Build and publish these docs: how/docs.md
+    - Reference: reference/index.md
     - Why:
         - why/index.md
         - Why a second parser: why/second-parser.md
