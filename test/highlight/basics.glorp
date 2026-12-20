@@ -1,0 +1,18 @@
+# A comment.
+# <- comment
+
+def wait(frames:UInt8) -> Bool:
+# <- keyword
+#   ^ function
+#        ^ variable.parameter
+#               ^ type
+    label top
+#   ^ keyword
+#         ^ label
+    asm.lda(TICK)
+#   ^ variable.builtin
+#       ^ function.builtin
+#           ^ constant
+    return done(frames)
+#   ^ keyword
+#          ^ function.call
