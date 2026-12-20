@@ -1,0 +1,45 @@
+==================
+A comment is no line, at any depth
+==================
+
+def f():
+    if a:
+        b()
+# at the margin
+        c()
+  # between
+    d()
+
+---
+
+(source_file
+  (function_definition
+    (identifier)
+    (parameters)
+    (function_body
+      (if_statement
+        (identifier)
+        (block
+          (call_statement (call (identifier) (argument_list)))
+          (comment)
+          (call_statement (call (identifier) (argument_list)))))
+      (comment)
+      (call_statement (call (identifier) (argument_list))))))
+
+==================
+A line break in brackets ends nothing
+==================
+
+def f():
+    g(1,
+2)
+
+---
+
+(source_file
+  (function_definition
+    (identifier)
+    (parameters)
+    (function_body
+      (call_statement
+        (call (identifier) (argument_list (number) (number)))))))

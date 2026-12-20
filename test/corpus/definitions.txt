@@ -1,0 +1,69 @@
+==================
+Imports, constants and variables
+==================
+
+import a.b as c
+from . import (d, e as f,)
+@constant()
+TICK:UInt8 = 0x1F
+lives:UInt8[3] = [1, 2, 3]
+
+---
+
+(source_file
+  (import_statement (dotted_name (identifier) (identifier)) (identifier))
+  (import_from_statement
+    (relative_name)
+    (imported_name (identifier))
+    (imported_name (identifier) (identifier)))
+  (decorated_definition
+    (decorator (identifier) (argument_list))
+    (constant_declaration
+      (identifier)
+      (type (dotted_name (identifier)))
+      (number)))
+  (variable_declaration
+    (identifier)
+    (type (dotted_name (identifier)) (type_brackets (number)))
+    (list (number) (number) (number))))
+
+==================
+Doc comments of a module, a class, a field and a function
+==================
+
+"""A module."""
+
+class Channel(Base):
+    """A class."""
+    duty:UInt8 = 0
+    """A field."""
+    @static
+    COUNT = 4
+
+    def play(self, pitch:&UInt16) -> Bool:
+        """A method."""
+
+---
+
+(source_file
+  (doc_comment)
+  (class_definition
+    (identifier)
+    (base_list (type (dotted_name (identifier))))
+    (class_body
+      (doc_comment)
+      (field_definition
+        (identifier)
+        (type (dotted_name (identifier)))
+        (number)
+        (doc_comment))
+      (decorated_member
+        (decorator (identifier))
+        (constant_declaration (identifier) (number)))
+      (function_definition
+        (identifier)
+        (parameters
+          (parameter (identifier))
+          (parameter (identifier) (type (dotted_name (identifier)))))
+        (type (dotted_name (identifier)))
+        (function_body (doc_comment))))))

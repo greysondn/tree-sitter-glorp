@@ -1,0 +1,58 @@
+==================
+Loops and match
+==================
+
+def f():
+    for (i:UInt8 = 0; (i < 10); i = i + 1):
+        pass
+    do while (x):
+        goto top
+    match (x):
+        case 1, 2:
+            return
+        case _:
+            label top
+
+---
+
+(source_file
+  (function_definition
+    (identifier)
+    (parameters)
+    (function_body
+      (for_statement
+        (typed_assignment (identifier) (type (dotted_name (identifier))) (number))
+        (parenthesized_expression (binary_operator (identifier) (number)))
+        (assignment (identifier) (binary_operator (identifier) (number)))
+        (block (pass_statement)))
+      (do_while_statement
+        (parenthesized_expression (identifier))
+        (block (goto_statement (identifier))))
+      (match_statement
+        (parenthesized_expression (identifier))
+        (case_clause (number) (number) (block (return_statement)))
+        (case_clause (identifier) (block (label_statement (identifier))))))))
+
+==================
+Operators bind as Python's do
+==================
+
+def f():
+    *p = not a == -b + c * 2
+
+---
+
+(source_file
+  (function_definition
+    (identifier)
+    (parameters)
+    (function_body
+      (assignment_statement
+        (assignment
+          (dereference (identifier))
+          (not_operator
+            (binary_operator
+              (identifier)
+              (binary_operator
+                (unary_operator (identifier))
+                (binary_operator (identifier) (number))))))))))

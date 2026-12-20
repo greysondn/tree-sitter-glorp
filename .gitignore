@@ -6,3 +6,8 @@ node_modules/
 site/
 .venv/
 .cache/
+*.pyd
+*.so
+*.dll
+*.o
+*.obj

@@ -1,0 +1,28 @@
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = [ "setuptools>=62.4.0", "wheel" ]
+
+[project]
+classifiers = [
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Compilers",
+  "Topic :: Text Processing :: Linguistic",
+  "Typing :: Typed",
+]
+description = "A tree-sitter grammar for Glorp."
+keywords = [ "incremental", "parsing", "tree-sitter", "glorp" ]
+license.text = "UNLICENSED"
+name = "tree-sitter-glorp"
+readme = "README.md"
+requires-python = ">=3.10"
+version = "0.0.1"
+
+[project.urls]
+Homepage = "https://github.com/greysondn/tree-sitter-glorp"
+
+[project.optional-dependencies]
+core = [ "tree-sitter>=0.25" ]
+
+[tool.cibuildwheel]
+build = "cp310-*"
+build-frontend = "build"
