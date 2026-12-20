@@ -263,6 +263,13 @@ details[open]:is(.note,.abstract,.summary,.tldr,.info,.todo,.tip,.hint,.importan
             
                 
                     <li>
+                        <a href="reference/" 
+                           >Reference</a>
+                    </li>
+                
+            
+                
+                    <li>
                         <a href="why/" 
                            >Why</a>
                     </li>
@@ -331,23 +338,17 @@ details[open]:is(.note,.abstract,.summary,.tldr,.info,.todo,.tip,.hint,.importan
     <h1 id="tree-sitter-glorp">tree-sitter-glorp</h1>
 <!--prov:1-->
 
-<p>A <a href="https://tree-sitter.github.io/tree-sitter/">tree-sitter</a> grammar for Glorp, a language for editing and recompiling the code of classic games.</p>
+<p>A <a href="https://tree-sitter.github.io/tree-sitter/">tree-sitter</a> grammar for Glorp, a language for editing and recompiling the code of classic games. It comes with a Python package, <code>tree_sitter_glorp</code>, and a highlight query.</p>
 <!--prov:2-->
 
-<div class="admonition warning">
-<p class="admonition-title">Not written yet</p>
-<p>This repository holds its documentation site and no grammar. There is nothing to install.</p>
-</div>
+<h2 id="what-it-is-for">What it is for</h2>
 <!--prov:3-->
 
-<h2 id="what-it-is-for">What it is for</h2>
+<p>A tree-sitter grammar turns source text into a syntax tree that other tools can read. The first intended reader is the API plugin of <a href="https://greysondn.github.io/mkdocs-lab-lattice/">mkdocs-lab-lattice</a>, so that doc comments in <code>.glorp</code> files can become API pages. The plugin reads Python today. A file in any other language is not documented incorrectly. It is not documented.</p>
 <!--prov:4-->
 
-<p>A tree-sitter grammar turns source text into a syntax tree that other tools can read. The first intended reader is the API plugin of <a href="https://greysondn.github.io/mkdocs-lab-lattice/">mkdocs-lab-lattice</a>, so that doc comments in <code>.glorp</code> files can become API pages. The plugin reads Python today. A file in any other language is not documented incorrectly. It is not documented.</p>
-<!--prov:5-->
-
 <h2 id="names">Names</h2>
-<!--prov:6-->
+<!--prov:5-->
 
 <table>
 <thead>
@@ -369,18 +370,26 @@ details[open]:is(.note,.abstract,.summary,.tldr,.info,.todo,.tip,.hint,.importan
 <td>Grammar</td>
 <td><code>glorp</code></td>
 </tr>
+<tr>
+<td>Scope</td>
+<td><code>source.glorp</code></td>
+</tr>
 </tbody>
 </table>
+<!--prov:6-->
+
+<p>It is not on PyPI.</p>
 <!--prov:7-->
 
 <h2 id="where-to-go">Where to go</h2>
 <!--prov:8-->
 
 <ul>
-<li><a href="how/">How</a>: how to work on this repository.</li>
+<li><a href="how/">How</a>: use it from Python, or change it.</li>
+<li><a href="reference/">Reference</a>: the nodes of the tree.</li>
 <li><a href="why/">Why</a>: why it exists beside Glorp's own parser.</li>
 </ul>
-<script type="application/json" class="provenance-data">{"blocks": [{"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 2}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 5}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 2}], "kind": "model", "person": "claude", "locked": false, "reason": ""}], "icons": {"human": "\u270e", "model": "\u2726", "locked": "\ud83d\udd12"}}</script>
+<script type="application/json" class="provenance-data">{"blocks": [{"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 6}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 3}], "kind": "model", "person": "claude", "locked": false, "reason": ""}], "icons": {"human": "\u270e", "model": "\u2726", "locked": "\ud83d\udd12"}}</script>
 
     
 

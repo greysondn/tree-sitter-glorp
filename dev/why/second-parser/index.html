@@ -263,6 +263,13 @@ details[open]:is(.note,.abstract,.summary,.tldr,.info,.todo,.tip,.hint,.importan
             
                 
                     <li>
+                        <a href="../../reference/" 
+                           >Reference</a>
+                    </li>
+                
+            
+                
+                    <li>
                         <a href="../" aria-current="true"
                            >Why</a>
                     </li>
@@ -382,7 +389,25 @@ details[open]:is(.note,.abstract,.summary,.tldr,.info,.todo,.tip,.hint,.importan
 <!--prov:3-->
 
 <p>The cost is that the two can disagree. When they do, Glorp's parser is right and this grammar has a bug.</p>
-<script type="application/json" class="provenance-data">{"blocks": [{"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}], "icons": {"human": "\u270e", "model": "\u2726", "locked": "\ud83d\udd12"}}</script>
+<!--prov:4-->
+
+<h2 id="what-this-grammar-accepts-that-glorp-refuses">What this grammar accepts that Glorp refuses</h2>
+<!--prov:5-->
+
+<p>The grammar is meant to read everything Glorp reads. It does not try to refuse everything Glorp refuses, because a tool that shows or documents code is of little use if it gives up on a file over a rule of meaning. Some of what it lets through:</p>
+<!--prov:6-->
+
+<ul>
+<li>a condition without its parentheses, such as <code>if a &lt; 1:</code>;</li>
+<li>comparisons that chain, such as <code>a &lt; b &lt; c</code>;</li>
+<li>tabs as indentation;</li>
+<li>words Python reserves and Glorp does not use, such as <code>in</code> and <code>None</code>, as names;</li>
+<li>any decorator name, on anything that takes a decorator.</li>
+</ul>
+<!--prov:7-->
+
+<p>So a tree without errors means the text could be read. It does not mean the text is Glorp. Glorp will tell you that, at length.</p>
+<script type="application/json" class="provenance-data">{"blocks": [{"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 5}], "kind": "model", "person": "claude", "locked": false, "reason": ""}, {"by": [{"label": "Claude Sonnet 5.5 (via J. \"Dorian Greyson\" L.)", "kind": "model", "lines": 1}], "kind": "model", "person": "claude", "locked": false, "reason": ""}], "icons": {"human": "\u270e", "model": "\u2726", "locked": "\ud83d\udd12"}}</script>
 
     
 
@@ -400,6 +425,17 @@ details[open]:is(.note,.abstract,.summary,.tldr,.info,.todo,.tip,.hint,.importan
         
             <li>
                 <a href="#why-a-second-parser">Why a second parser</a>
+                
+                    
+    <ul>
+        
+            <li>
+                <a href="#what-this-grammar-accepts-that-glorp-refuses">What this grammar accepts that Glorp refuses</a>
+                
+            </li>
+        
+    </ul>
+
                 
             </li>
         
