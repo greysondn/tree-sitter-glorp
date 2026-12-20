@@ -1,6 +1,6 @@
 [build-system]
 build-backend = "setuptools.build_meta"
-requires = [ "setuptools>=62.4.0", "wheel" ]
+requires = [ "setuptools>=77.0.3", "wheel" ]
 
 [project]
 classifiers = [
@@ -11,7 +11,8 @@ classifiers = [
 ]
 description = "A tree-sitter grammar for Glorp."
 keywords = [ "incremental", "parsing", "tree-sitter", "glorp" ]
-license.text = "UNLICENSED"
+license = "MIT"
+license-files = ["LICENSE"]
 name = "tree-sitter-glorp"
 readme = "README.md"
 requires-python = ">=3.10"

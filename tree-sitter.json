@@ -12,7 +12,7 @@
     ],
     "metadata": {
         "version": "0.0.1",
-        "license": "UNLICENSED",
+        "license": "MIT",
         "description": "A tree-sitter grammar for Glorp.",
         "links": {
             "repository": "https://github.com/greysondn/tree-sitter-glorp"
